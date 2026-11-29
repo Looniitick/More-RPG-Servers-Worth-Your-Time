@@ -8,7 +8,7 @@
 https://www.youtube.com/watch?v=4Y-TN0VwPd0
 
 [![Subscribe](https://img.shields.io/badge/YouTube-Subscribe-red?style=for-the-badge&logo=youtube&logoColor=white)](https://youtube.com/@Looniitick) ‎ 
-[![Discord](https://img.shields.io/badge/The_Crossroads-Join-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/Znp8tts32E)
+[![Discord](https://img.shields.io/badge/My_Discord-join_please-blue?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/nKMVURRxHY)
 
 ---
 
